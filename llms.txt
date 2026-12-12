@@ -1,0 +1,18 @@
+# UnlimitedBD Caption Studio
+
+> Convert timed transcript segments to SRT and WebVTT with bounded line wrapping and explicit overlap validation.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Ordered integer millisecond start and end times and transcript text.
+
+Outputs: SRT and WebVTT strings and cue count.
+
+Limits: Does not recognize speech or translate text. Timing supplied externally. No external services.
